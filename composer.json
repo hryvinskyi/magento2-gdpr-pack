@@ -1,0 +1,31 @@
+{
+    "name": "hryvinskyi/magento2-gdpr-pack",
+    "version": "1.0.0",
+    "description": "Data-subject rights (GDPR) for Magento 2: export, erase and anonymise a shopper's personal data on request, with the request lifecycle, journal, e-mails, cron and command line, the admin screens, the storefront pages, the REST and GraphQL APIs, and providers for customers, orders, carts, newsletter subscriptions, reviews, wishlists, saved payment methods and persistent sessions.",
+    "type": "metapackage",
+    "require": {
+        "magento/framework": "*",
+        "hryvinskyi/magento2-clock": "1.0.*",
+        "hryvinskyi/magento2-rate-limit": "1.0.*",
+        "hryvinskyi/magento2-document-export": "1.0.*",
+        "hryvinskyi/magento2-gdpr-api": "1.0.*",
+        "hryvinskyi/magento2-gdpr": "1.0.*",
+        "hryvinskyi/magento2-gdpr-sales": "1.0.*",
+        "hryvinskyi/magento2-gdpr-newsletter": "1.0.*",
+        "hryvinskyi/magento2-gdpr-review": "1.0.*",
+        "hryvinskyi/magento2-gdpr-wishlist": "1.0.*",
+        "hryvinskyi/magento2-gdpr-vault": "1.0.*",
+        "hryvinskyi/magento2-gdpr-admin-ui": "1.0.*",
+        "hryvinskyi/magento2-gdpr-frontend": "1.0.*",
+        "hryvinskyi/magento2-gdpr-graph-ql": "1.0.*"
+    },
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "license": [
+        "MIT"
+    ]
+}
