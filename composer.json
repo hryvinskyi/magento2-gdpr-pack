@@ -1,6 +1,6 @@
 {
     "name": "hryvinskyi/magento2-gdpr-pack",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Data-subject rights (GDPR) for Magento 2: export, erase and anonymise a shopper's personal data on request, with the request lifecycle, journal, e-mails, cron and command line, the admin screens, the storefront pages, the REST and GraphQL APIs, and providers for customers, orders, carts, newsletter subscriptions, reviews, wishlists, saved payment methods and persistent sessions.",
     "type": "metapackage",
     "require": {
@@ -18,6 +18,11 @@
         "hryvinskyi/magento2-gdpr-admin-ui": "1.0.*",
         "hryvinskyi/magento2-gdpr-frontend": "1.0.*",
         "hryvinskyi/magento2-gdpr-graph-ql": "1.0.*"
+    },
+    "suggest": {
+        "hryvinskyi/magento2-customer-sign-in-gdpr": "Adds the sign-in methods of hryvinskyi/magento2-customer-sign-in to the requests",
+        "hryvinskyi/magento2-email-logger-gdpr": "Adds the emails logged by hryvinskyi/magento2-module-email-logger to the requests",
+        "hryvinskyi/magento2-privacy-consent-gdpr": "Adds the consent journal of hryvinskyi/magento2-privacy-consent to the requests"
     },
     "authors": [
         {
